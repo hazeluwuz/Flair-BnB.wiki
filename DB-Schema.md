@@ -1,0 +1,1 @@
+(https://raw.githubusercontent.com/hazeluwuz/API-Project/dev/backend/db-schema.png)
