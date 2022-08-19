@@ -1,4 +1,4 @@
-# AirBnB Clone
+# Flair-BnB (AirBnB Clone)
 
 ## Database Schema Design
 
