@@ -10,9 +10,7 @@ store = {
                         user: {userData for who reviewed}
                     }
             },
-            images: {normalizedImageData}
         },
-        optionalOrderedList: []
     }
 }
 ```
