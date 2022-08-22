@@ -2,17 +2,32 @@
 store = {
     session: {},
     spots: {
-        spotId: {
-            spotData,
-            reviews:{
-                reviewId: {
-                        reviewData,
-                        user: {userData for who reviewed}
-                    }
+        allSpots: {
+            spotId: {
+                spotData,
+                reviews:{
+                    reviewId: {
+                            reviewData,
+                            user: {userData for who reviewed}
+                        }
+                },
             },
-        },
+        }
+        spotDetails: {
+            spotId: {
+                spotData,
+                Images:{
+                    ImageId: {
+                            imageData,
+                        }
+                },
+                Owner: {
+                    OwnerId: {
+                            ownerData
+                        }
+                }
+            },
+        }
     },
-    images: {
-    }
 }
 ```
