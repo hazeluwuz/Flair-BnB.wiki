@@ -12,7 +12,7 @@ store = {
                         }
                 },
             },
-        }
+        },
         spotDetails: {
             spotId: {
                 spotData,
