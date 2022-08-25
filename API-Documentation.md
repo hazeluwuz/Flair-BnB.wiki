@@ -1,9 +1,5 @@
 # Flair-BnB (AirBnB Clone)
 
-## Database Schema Design
-
-![airbnb-database-schema](https://raw.githubusercontent.com/hazeluwuz/API-Project/dev/backend/db-schema.png)
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
