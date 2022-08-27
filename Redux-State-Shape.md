@@ -6,13 +6,11 @@ store = {
                 spotData,
                 Images:{
                     ImageId: {
-                            imageData,
-                        }
+                        imageData,
+                    }
                 },
                 Owner: {
-                    OwnerId: {
-                            ownerData
-                        }
+                     ownerData
                 }
             },
         },
